@@ -3,7 +3,7 @@
 <p align="center">
   <b>MSc student in Data Science & Business Informatics @ University of Pisa</b><br>
   Business background · Machine learning · Analytics<br>
-  🔎 Looking for a <b>Data / Business Analyst internship</b>
+  🔎 Looking for a <b>Business / Data Scientist internship</b>
 </p>
 
 <p align="center">

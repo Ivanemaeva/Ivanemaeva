@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ivane Maeva 
 
 <p align="center">
-  <b>MSc student in Data Science & Business Informatics @ University of Pisa</b><br>
+  <b>MSc student in Data Science & Business Informatics @Unipi</b><br>
   Business background · Machine learning · Analytics<br>
   🔎 Looking for a <b>Business / Data Scientist internship</b>
 </p>
